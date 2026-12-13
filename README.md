@@ -66,10 +66,10 @@ leak case is classified on the device.
 
 ```bash
 git clone https://github.com/heyitsyang/Irrigation-Gusher-Detector.git
-cd Irrigation-Gusher-Detector
+cd Irrigation-Gusher-Detector/firmware
 ```
 
-Create `include/credentials.h` — it is deliberately not in the repo:
+Create `include/credentials.h` (inside `firmware/`) — it is deliberately not in the repo:
 
 ```c
 #define WIFI_SSID      "your-ssid"
@@ -103,5 +103,5 @@ Full detail in [docs/building-and-flashing.md](docs/building-and-flashing.md).
 ## Status
 
 Running in production on a four-zone system. The pressure sensor is optional — set
-`PRESSURE_SENSOR_INSTALLED` to `0` in [src/main.cpp](src/main.cpp) and every pressure topic
+`PRESSURE_SENSOR_INSTALLED` to `0` in [firmware/src/main.cpp](firmware/src/main.cpp) and every pressure topic
 reports the unavailable sentinel instead.

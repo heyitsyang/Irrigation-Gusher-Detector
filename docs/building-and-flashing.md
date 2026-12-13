@@ -4,7 +4,7 @@
 
 [PlatformIO](https://platformio.org/) with the `espressif32` platform and the Arduino
 framework, targeting `seeed_xiao_esp32s3`. Everything is declared in
-[platformio.ini](../platformio.ini); no manual SDK setup is needed.
+[platformio.ini](../firmware/platformio.ini); no manual SDK setup is needed.
 
 Libraries are resolved automatically: ezTime, PubSubClient, WebSerial, and ESP Async WebServer.
 
@@ -13,7 +13,7 @@ Libraries are resolved automatically: ezTime, PubSubClient, WebSerial, and ESP A
 
 ## Credentials
 
-`include/credentials.h` is not in the repository. Create it before the first build:
+`firmware/include/credentials.h` is not in the repository. Create it before the first build:
 
 ```c
 #ifndef CREDENTIALS_H
@@ -47,7 +47,7 @@ pio run -e release_wOTA -t upload      # build + flash over the network
 pio run -e release_wCOM                # build only, no flash
 ```
 
-Set `upload_port` / `monitor_port` in [platformio.ini](../platformio.ini) to match your
+Set `upload_port` / `monitor_port` in [platformio.ini](../firmware/platformio.ini) to match your
 system, and `upload_port` in the OTA environment to your device's hostname or IP.
 
 ## First flash must be over USB
@@ -73,7 +73,7 @@ client connects, so boot messages are not lost.
 
 ## The `i2c-scan` environment
 
-A standalone diagnostic sketch, [test/i2c_scan.cpp](../test/i2c_scan.cpp), that replaces the
+A standalone diagnostic sketch, [test/i2c_scan.cpp](../firmware/test/i2c_scan.cpp), that replaces the
 main firmware entirely (`build_src_filter` excludes `src/`). It scans every address and reports
 bus state, which distinguishes "sensor not responding" from "bus is wedged."
 

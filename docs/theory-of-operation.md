@@ -3,7 +3,7 @@
 Each section states what the firmware does, then the failure it is avoiding. Most of these
 decisions look arbitrary until you know what went wrong without them.
 
-All of this lives in [src/main.cpp](../src/main.cpp).
+All of this lives in [src/main.cpp](../firmware/src/main.cpp).
 
 ## Session lifecycle
 

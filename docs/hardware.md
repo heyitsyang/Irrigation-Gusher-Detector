@@ -20,7 +20,7 @@ regulator between tank and sensor when bench testing.
 
 ## Pinout
 
-Defined at the top of [src/main.cpp](../src/main.cpp).
+Defined at the top of [src/main.cpp](../firmware/src/main.cpp).
 
 | Signal | GPIO | XIAO pad | Direction | Active |
 |---|---|---|---|---|

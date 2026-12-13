@@ -160,7 +160,7 @@ never be sent. Consumers must not assume `valve_leak` implies the session has en
 
 ## Tunable parameters
 
-Defined at the top of [src/main.cpp](../src/main.cpp).
+Defined at the top of [src/main.cpp](../firmware/src/main.cpp).
 
 | Constant | Default | Effect |
 |---|---|---|
